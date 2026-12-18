@@ -1,0 +1,6 @@
+name: ple-axiom-harness
+version: "0.1.0"
+model_api: google-cloud/gemini-3.8-flash
+entrypoint:
+  serve: serve.py
+  harness: harness.py

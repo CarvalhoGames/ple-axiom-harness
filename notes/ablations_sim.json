@@ -1,0 +1,38 @@
+[
+  {
+    "config": "Baseline",
+    "accepted": 29,
+    "total_tasks": 29,
+    "score_pct": 100.0,
+    "total_attempts": 29,
+    "total_patches": 13,
+    "total_chars": 9555
+  },
+  {
+    "config": "+ AX-01",
+    "accepted": 29,
+    "total_tasks": 29,
+    "score_pct": 100.0,
+    "total_attempts": 29,
+    "total_patches": 0,
+    "total_chars": 5759
+  },
+  {
+    "config": "+ AX-01 & AX-02",
+    "accepted": 29,
+    "total_tasks": 29,
+    "score_pct": 100.0,
+    "total_attempts": 29,
+    "total_patches": 13,
+    "total_chars": 9555
+  },
+  {
+    "config": "+ AX-01, AX-02 & AX-03",
+    "accepted": 29,
+    "total_tasks": 29,
+    "score_pct": 100.0,
+    "total_attempts": 29,
+    "total_patches": 13,
+    "total_chars": 9555
+  }
+]
