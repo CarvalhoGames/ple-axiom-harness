@@ -57,9 +57,10 @@ for row in ablations:
 
 y -= 8
 line("3. Case Notes & Known Limitations", size=12, bold=True, gap=16)
-line("- Q4: telemetry_sim.json records attempts=2, patches_applied=2 (review vs. 1/0 editorial note).", size=9, gap=13)
-line("- Q5: bending moment sign convention note (50.00 kN*m vs. -50.00 kN*m).", size=9, gap=13)
-line("- Live API: live_api=True blocked (HTTP 402 RESOURCE_EXHAUSTED / UnicodeEncodeError); no live JSON.", size=9, gap=13)
+line("- Violations: AX-01-NO-NEG-PHYSICAL in telemetry_sim.json (accepted=True after retry/patch).", size=9, gap=13)
+line("- Q4: JSON records attempts=2, patches_applied=2 (reconciled vs. 1/0 editorial note).", size=9, gap=13)
+line("- Q5: bending moment sign mismatch (50.00 kN*m vs. -50.00 kN*m; confirm sign).", size=9, gap=13)
+line("- Live API: live_api=True blocked (HTTP 402 / UnicodeEncodeError); no live JSON.", size=9, gap=13)
 
 c.save()
 print(f"PDF generated: {OUT_PDF} ({OUT_PDF.stat().st_size} bytes)")
