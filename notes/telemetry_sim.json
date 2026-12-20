@@ -1,0 +1,32 @@
+[
+  {
+    "model": "local_deterministic_fallback",
+    "live_api": false,
+    "key_valid_length": 0,
+    "elapsed_s": 0.01,
+    "accepted": true,
+    "attempts": 2,
+    "patches_applied": 2,
+    "estimated_chars": 544,
+    "violations_seen": [
+      "[AX-01-NO-NEG-PHYSICAL] Violação de padrão proibido: Grandezas físicas de massa, tempo, distância, carga/força, tensão/corrente, potência ou temperatura absoluta não podem ser negativas.",
+      "Momento no engaste em balanço deve explicitar o sinal negativo (convenção de fibras superiores)."
+    ],
+    "prompt": "Determine o momento fletor no engaste de uma viga em balanço com L = 3,5 m, carga distribuída q = 18 kN/m e carga pontual P = 40 kN na extremidade livre."
+  },
+  {
+    "model": "local_deterministic_fallback",
+    "live_api": false,
+    "key_valid_length": 0,
+    "elapsed_s": 0.0,
+    "accepted": true,
+    "attempts": 2,
+    "patches_applied": 2,
+    "estimated_chars": 547,
+    "violations_seen": [
+      "[AX-01-NO-NEG-PHYSICAL] Violação de padrão proibido: Grandezas físicas de massa, tempo, distância, carga/força, tensão/corrente, potência ou temperatura absoluta não podem ser negativas.",
+      "Momento no engaste em balanço deve explicitar o sinal negativo (convenção de fibras superiores)."
+    ],
+    "prompt": "Determine o momento fletor no engaste de uma viga em balanço com L = 8,5 m, carga distribuída q = 19 kN/m e carga pontual P = 45 kN na extremidade livre."
+  }
+]
